@@ -1,0 +1,5 @@
+{
+  "algorithm": "logreg",
+  "value": 10.0,
+  "threshold": 0.34
+}
